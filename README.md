@@ -1,14 +1,16 @@
 # LandingAI
 
+> TypeScript project: LandingAI
+
 ## About
 
-No description has been written yet.
+This is a TypeScript project. A fuller description still needs to be written by the owner.
+
+## Tech stack
 
 - **Main language:** TypeScript
-- **Origin:** This is an original repository.
-- **Last updated:** 2026-03-08
 
-## Files
+## Project structure
 
 - `Recording 2026-03-09 023249.mp4`
 - `SBCParser/`
@@ -27,6 +29,14 @@ No description has been written yet.
 - `schema.json`
 - `testing.json`
 
+## Getting started
+
+Run instructions are not written yet. Check the files listed above.
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
